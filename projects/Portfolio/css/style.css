@@ -1,95 +1,508 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <!---Oswald--->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
-    <!---Italianno--->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Italianno&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="./style.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Crystallized by Sammy Lamoreaux</title>
-  </head>
-  <body>
-    <header>
-        <img class="logoimg"src="./image/Logo.png">
-      <nav class="navbar">
-        <ul class="navlinks">
-          <li><a href="#aboutme">About Me</a></li>
-          <li><a href="#products">Products</a></li>
-          <li><a href="#course-projects">Course Projects</a></li>
-          <li><a href="#contactme">Contact Me</a></li>
-        </ul>
-      </nav>
-    </header>
-    <main>
-     <section id="aboutme">
-       <h2>About Me</h2>
-     <p>My name is Sammy Lamoreaux, and I’m from Spokane, Washington. I’m currently a senior at Eastern Washington University, where I work as a Marketing and Productions Assistant for EWU Athletics for the past 4 years. Through this role, I discovered my love for creativity and finding ways to stand out; sometimes with a little extra sparkle!
-<br><br>
-What started as a fun project rhinestoning a football quickly grew into requests for other sports. Since then, I’ve created a football helmet, volleyball, and basketball. Now, I’m excited to turn my hobby into something bigger and bring a little sparkle to everyone!</p>
-    <img class="me" src="image/Photo of me 1.png"
-     </section>
-    <section id="products">
-      <h2>Products</h2>
-      <div class="football">
-        <img class="footballpic" src="image/football.JPEG">  
-        <p>Football</p>
-        <p>$500</p>
-      </div>
-      <div class="helmet">
-        <img class="helmetpic" src="image/helemt.JPEG">  
-        <p>Helmet</p>
-        <p>$5000</p>
-      </div>
-      <div class="bball">
-        <img class="bballpic" src="image/bball.png">  
-        <p>Basketball</p>
-        <p>$800</p>
-      </div>
-    </section>
-    <section id="course-projects">
-      <h2>Course Projects</h2>
-      <a href="">Recipe</a>
-      <a href="">Tribute</a>
-    </section>
-    <section id="contactme">
-      <h2>Contact Me</h2>
-      <form action="mailto:sammylammy0118@gmail.com" method="post" enctype="text/plain">
+/* ===========================
+   Crystallized by Sammy Lamoreaux
+   =========================== */
 
-      
-        <input type="text" name="name" placeholder="Your Name" required>
-        <br><br>
+* {
+  box-sizing: border-box;
+}
 
-        <input type="email" name="email" placeholder="Email" required>
-        <br><br>
+html {
+  background: #000000;
+}
 
-       
-        <input type="text" name="item" placeholder="What would you like rhinestoned?">
-        <br><br>
+body {
+  max-width: 1280px;
+  margin: 0 auto;
+  background: #000000;
+  color: #ffffff;
+  font-family: "Oswald", sans-serif;
+  font-weight: 300;
+}
 
-        
-        <textarea name="message" placeholder="Message" rows="5"></textarea>
-        <br><br>
+h1,
+h2,
+p {
+  margin: 0;
+}
 
-        <button type="submit">Submit</button>
+a {
+  color: #ffffff;
+}
 
-    </form>
-    </section>
-    </main>
-    <footer>
-      <img src="image/Logo.png">
-        <p>Sammy Lamoreaux<br>
-        December 9th, 2026</p>
 
-      <a href="">Reflection</a>
-    </footer>
+
+header {
+  display: flex;
+  flex-direction: column;
+  background: #000000;
+}
+
+
+.logoimg {
+  margin: 75px auto 0;
+}
+
+.navbar {
+  margin-top: 53px;
+  padding: 60px 0px 40px;
+  background: #292a2d;
+}
+
+.navlinks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 80px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.navlinks a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 222px;
+  height: 90px;
+  border-radius: 45px;
+  background: #73272d;
+  font-size: 34px;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+.navlinks a:hover {
+  background: #8a2f37;
+}
+
+/* The hero is not shown in the mockup. */
+#hero {
+  display: none;
+}
+
+
+#aboutme {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0px 123px;
+  margin-bottom: 50px;
+  padding: 104px 76px 96px;
+}
+
+#aboutme h2 {
+  width: 100%;
+  margin-bottom: 24px;
+  font-size: 58px;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+#aboutme p {
+  width: 620px;
+  font-size: 26px;
+  line-height: 1.4;
+}
+
+.me {
+  width: 344px;
+  height: 600px;
+  margin-top: -125px;
+  object-fit: cover;
+}
+
+/* ---------- Products ---------- */
+
+#products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 45px;
+  margin-top: 60px;
+  padding: 40px 20px 100px;
+  background: #292a2d;
   
-    
-  </body>
-</html>
+}
+
+#products h2 {
+  width: 100%;
+  margin-bottom: 48px;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 1.1;
+  text-align: center;
+}
+.football p,
+.helmet p,
+.bball p {
+  display: flex;
+  justify-content: center;
+  width: 223px;
+  background: #73272d;
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 32px;
+}
+
+.football p:first-of-type,
+.helmet p:first-of-type,
+.bball p:first-of-type {
+  height: 66px;
+  padding-top: 19px;
+  border-radius: 24px 24px 0 0;
+}
+
+.football p:last-of-type,
+.helmet p:last-of-type,
+.bball p:last-of-type
+{
+  height: 52px;
+  border-radius: 0 0 24px 24px;
+}
+
+
+/* ---------- Course Projects ---------- */
+
+#course-projects {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 108px;
+  padding: 69px 84px 174px 76px;
+  background: #000000;
+}
+
+#course-projects h2 {
+  text-align: center;
+  width: 100%;
+  margin-bottom: 90px;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+#course-projects a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  width: 391px;
+  height: 91px;
+  border: 1px solid #4f5050;
+  background: #73272d;
+  font-size: 32px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* ---------- Contact ---------- */
+
+#contactme {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 154px 20px 142px;
+  background: #292a2d;
+}
+
+#contactme h2 {
+  width: 662px;
+  max-width: 100%;
+  padding: 40px 48px 0;
+  background: #73272d;
+  font-size: 54px;
+  font-weight: 400;
+  line-height: 1.1;
+  text-align: center;
+}
+
+#contactme form {
+  display: flex;
+  flex-direction: column;
+  gap: 74px;
+  width: 662px;
+  max-width: 100%;
+  padding: 58px 48px 92px;
+  background: #73272d;
+}
+
+#contactme br {
+  display: none;
+}
+
+#contactme input,
+#contactme textarea {
+  width: 100%;
+  height: 52px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 11px;
+  background: #292a2d;
+  color: #ffffff;
+  font-family: "Oswald", sans-serif;
+  font-size: 26px;
+  font-weight: 300;
+}
+
+#contactme textarea {
+  padding-top: 11px;
+  resize: none;
+}
+
+#contactme input::placeholder,
+#contactme textarea::placeholder {
+  color: #ffffff;
+  opacity: 1;
+}
+
+#contactme button {
+  width: 390px;
+  height: 91px;
+  margin: 0 auto;
+  border: 0;
+  border-radius: 15px;
+  background: #292a2d;
+  color: #ffffff;
+  font-family: "Oswald", sans-serif;
+  font-size: 33px;
+  cursor: pointer;
+}
+
+#contactme button:hover {
+  background: #35363a;
+}
+
+/* ---------- Footer ---------- */
+
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 64px 20px 100px;
+  background: #000000;
+  text-align: center;
+}
+
+footer img {
+  width: 220px;
+}
+
+footer p {
+  margin-top: 40px;
+  font-size: 25px;
+  line-height: 1.4;
+}
+
+footer a {
+  margin-top: 36px;
+  color: #73272d;
+  font-family: "Italianno", cursive;
+  font-size: 26px;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #8a2f37;
+}
+
+/* ---------- Smaller screens ---------- */
+
+@media (max-width: 1240px) {
+  .navlinks {
+    gap: 30px;
+  }
+
+  .navlinks a {
+    width: 190px;
+    height: 76px;
+    font-size: 28px;
+  }
+
+  #aboutme {
+    flex-direction: column;
+    gap: 40px;
+    padding: 70px 30px 80px;
+  }
+
+  #aboutme h2 {
+    width: auto;
+    margin-bottom: 0;
+  }
+
+  #aboutme p {
+    width: 100%;
+    max-width: 620px;
+  }
+
+  .me {
+    margin-top: 0;
+  }
+
+  #products {
+    gap: 0 30px;
+    padding: 40px 20px 80px;
+  }
+
+  .football,
+  .helmet,
+  .bball {
+    width: 320px;
+  }
+
+  #course-projects {
+    gap: 0 40px;
+    padding: 60px 30px 120px;
+  }
+
+  #course-projects h2 {
+    margin-bottom: 60px;
+  }
+
+  #course-projects a {
+    width: 460px;
+  }
+
+  #contactme {
+    padding: 100px 20px;
+  }
+}
+
+@media (max-width: 800px) {
+  .logoimg {
+    width: 320px;
+    margin-top: 50px;
+  }
+
+  .navbar {
+    margin-top: 30px;
+    padding: 30px 16px;
+  }
+
+  .navlinks {
+    gap: 14px;
+  }
+
+  .navlinks a {
+    width: 160px;
+    height: 60px;
+    font-size: 24px;
+  }
+
+  #aboutme {
+    padding: 50px 20px;
+  }
+
+  #aboutme h2,
+  #products h2,
+  #course-projects h2 {
+    font-size: 38px;
+  }
+
+  #aboutme p {
+    font-size: 22px;
+  }
+
+  .me {
+    width: 100%;
+    max-width: 344px;
+    height: 460px;
+  }
+
+  #products {
+    gap: 20px 0;
+    padding: 40px 16px 70px;
+  }
+
+  #products h2 {
+    margin-bottom: 10px;
+  }
+
+  .football,
+  .helmet,
+  .bball {
+    width: 100%;
+    max-width: 360px;
+  }
+
+  #course-projects {
+    gap: 20px;
+    padding: 50px 20px 80px;
+  }
+
+  #course-projects h2 {
+    margin-bottom: 20px;
+  }
+
+  #course-projects a {
+    width: 100%;
+    height: 140px;
+    font-size: 28px;
+  }
+
+  #contactme {
+    padding: 60px 16px;
+  }
+
+  #contactme h2 {
+    padding: 30px 20px 0;
+    font-size: 38px;
+  }
+
+  #contactme form {
+    gap: 20px;
+    padding: 30px 20px 50px;
+  }
+
+  #contactme input,
+  #contactme textarea {
+    height: 48px;
+    font-size: 20px;
+  }
+
+  #contactme textarea {
+    height: 90px;
+    padding-top: 10px;
+  }
+
+  #contactme button {
+    width: 100%;
+    height: 56px;
+    font-size: 22px;
+  }
+
+  footer {
+    padding: 50px 16px 70px;
+  }
+
+  footer img {
+    width: 180px;
+  }
+
+  footer p {
+    font-size: 22px;
+  }
+
+  footer a {
+    font-size: 24px;
+  }
+}
+
+#contactme {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 154px 20px 142px;
+  background: #292a2d;
+}
+
+#contactme h2 {
+  width: 662px;
+  max-width: 100%;
+  margin: 0 auto;
+
+}
+
+#contactme form {
+  margin: 0 auto;
+}
