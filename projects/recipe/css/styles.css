@@ -1,0 +1,103 @@
+body {
+  background-image: url("images/Stripes.jpeg");
+  text-align: center;
+  font-family: "Rubik", sans-serif;
+}
+
+.recipe-image {
+  width: 75%;
+}
+h1 {
+  font-family: "Henny Penny", system-ui;
+}
+
+h2 {
+  font-family: "Henny Penny", system-ui;
+}
+
+.wiki-image {
+  width: 75%;
+}
+
+ul {
+  list-style-type: none; /* Removes the bullets */
+  padding: 0; /* Removes default indentation */
+  margin: 0; /* Removes default spacing */
+}
+
+ol {
+  list-style-position: inside;
+}
+
+.recipe-header {
+  border: 5px solid #333333;
+  background-color: #ffffff;
+  margin: 0px auto 10px;
+  padding: 10px 0px 20px;
+  width: 50%;
+}
+
+.contents-begin {
+  border: 5px solid #333333;
+  background-color: #ffffff;
+  margin: 0 auto 10px;
+  padding: 10px;
+  width: 50%;
+}
+
+.ingredients {
+  border: 5px solid #333333;
+  background-color: #ffffff;
+  margin: 0 auto 10px;
+  padding: 5px 0px 30px;
+  width: 50%;
+}
+
+.directions {
+  text-align: center;
+  border: 5px solid #333333;
+  background-color: #ffffff;
+  margin: 0 auto 10px;
+  padding: 5px 25px 5px 0px;
+  width: 50%;
+}
+
+.wiki-header {
+  border: 5px solid #333333;
+  background-color: #ffffff;
+  margin: 0px auto 10px;
+  padding: 10px 0px 20px;
+  width: 50%;
+}
+
+.page-nav-wiki {
+  border: 5px solid #333333;
+  background-color: #ffffff;
+  margin: 0px auto 10px;
+  padding: 0px 0px 20px;
+  width: 50%;
+}
+
+.history {
+  border: 5px solid #333333;
+  background-color: #ffffff;
+  margin: 0px auto 10px;
+  padding: 0px 10px 30px;
+  width: 50%;
+}
+
+.variations {
+  border: 5px solid #333333;
+  background-color: #ffffff;
+  margin: 0px auto 10px;
+  padding: 0px 0px 30px;
+  width: 50%;
+}
+
+.sources {
+  border: 5px solid #333333;
+  background-color: #ffffff;
+  margin: 0px auto 10px;
+  padding: 0px 0px 30px;
+  width: 50%;
+}

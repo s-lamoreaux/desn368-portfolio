@@ -1,0 +1,91 @@
+body{
+  background-color: #552583;
+  font-family: "Oswald", sans-serif;
+  margin: 0;
+}
+
+h1{
+  font-weight: 600;
+  font-size: 60px;
+  color: white;
+  -webkit-text-stroke: 2.5px #FDB927;
+}
+
+header{
+   text-align: center;
+   color: white;
+   line-height: 10px;
+}
+
+.image{
+  width: 50%;
+  border: 10px solid #FDB927;
+  background-color: #ffffff;
+  margin: 0px auto 30px;
+  padding: 10px 10px 10px;
+  width: 25%;
+}
+
+h3{
+  font-weight: 1000;
+  font-size: 50px;
+  color: #552583;
+  -webkit-text-stroke: 1px #ffffff;
+}
+
+.About{
+  background-color: #FDB927;
+  width: 100%; 
+  padding: 5px 20px 50px;
+  font-size: 20px;
+}
+
+h4{
+  font-weight: 1000;
+  font-size: 50px;
+  color: #ffffff;
+  -webkit-text-stroke: 2px #FDB927;
+}
+
+h5{
+  font-size: 30px;
+  font-weight: 1000;
+  margin: 0px
+}
+
+li {
+  list-style: none;
+  padding: 10px 30px;
+  background-image: url("images/mini-ball.png");
+  background-repeat: no-repeat;
+  background-position: left center;
+  background-size: 20px;
+}
+
+
+.Timeline{
+  color: white;
+  width: 100%; 
+  padding: 5px 20px 50px;
+  font-size: 20px;
+}
+
+.Quote{
+  text-align: center;
+  background-color: #FDB927;
+  width: 100%; 
+  padding: 5px 20px;
+  font-size: 20px; 
+  margin: 0px 0px 50px;
+}
+
+footer{
+  text-align: center;
+  color: #ffffff;
+  margin: 0px 0px 20px
+  
+}
+
+a{
+  color: #FDB927
+}
