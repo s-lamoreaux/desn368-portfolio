@@ -209,6 +209,7 @@ header {
   height: 91px;
   border: 1px solid #4f5050;
   background: #73272d;
+  border-radius: 45px;
   font-size: 32px;
   font-weight: 500;
   text-decoration: none;
