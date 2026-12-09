@@ -140,7 +140,7 @@ header {
   height: 255px;
   margin-bottom: 10px;
   border: 1px solid #4f5050;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .football p,
