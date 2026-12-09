@@ -133,14 +133,23 @@ header {
   text-align: center;
 }
 
+.football,
+.helmet,
+.bball {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 360px;
+}
+
 .footballpic,
 .helmetpic,
 .bballpic {
-  width: 282px;
-  height: 255px;
-  margin-bottom: 10px;
+  width: 100%;
+  height: 325px;
+  margin-bottom: 7px;
   border: 1px solid #4f5050;
-  object-fit: contain;
+  object-fit: cover;
 }
 
 .football p,
@@ -165,12 +174,10 @@ header {
 
 .football p:last-of-type,
 .helmet p:last-of-type,
-.bball p:last-of-type
-{
+.bball p:last-of-type {
   height: 52px;
   border-radius: 0 0 24px 24px;
 }
-
 
 /* ---------- Course Projects ---------- */
 
