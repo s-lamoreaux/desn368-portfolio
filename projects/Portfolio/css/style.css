@@ -158,7 +158,7 @@ header {
 .bball p {
   display: flex;
   justify-content: center;
-  width: 223px;
+  width: 100px;
   background: #73272d;
   font-size: 32px;
   font-weight: 500;
