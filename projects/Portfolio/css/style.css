@@ -91,6 +91,7 @@ header {
 }
 
 #aboutme h2 {
+  font-family: "Italianno", cursive;
   width: 100%;
   margin-bottom: 24px;
   font-size: 58px;
@@ -125,6 +126,7 @@ header {
 }
 
 #products h2 {
+  font-family: "Italianno", cursive;
   width: 100%;
   margin-bottom: 48px;
   font-size: 48px;
@@ -193,6 +195,7 @@ header {
 }
 
 #course-projects h2 {
+  font-family: "Italianno", cursive;
   text-align: center;
   width: 100%;
   margin-bottom: 90px;
@@ -227,6 +230,7 @@ header {
 }
 
 #contactme h2 {
+  font-family: "Italianno", cursive;
   width: 662px;
   max-width: 100%;
   padding: 40px 48px 0;
