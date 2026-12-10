@@ -132,20 +132,6 @@ header {
   justify-content: center;
 }
 
-.me {
-  animation: sparkle 2.5s ease-in-out infinite;
-}
-
-@keyframes sparkle {
-  0%,
-  100% {
-    filter: drop-shadow(0 0 0 rgba(255, 255, 255, 0));
-  }
-  50% {
-    filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.9));
-  }
-}
-
 .outer-me {
   width: 100%;
   max-width: 345px;
@@ -189,22 +175,6 @@ header {
   max-width: 360px;
   aspect-ratio: 360 / 468;
   background-image: url("../image/Rectangle 6.png");
-}
-
-.football,
-.helmet,
-.bball {
-  animation: sparkle 2.5s ease-in-out infinite;
-}
-
-@keyframes sparkle {
-  0%,
-  100% {
-    filter: drop-shadow(0 0 0 rgba(255, 255, 255, 0));
-  }
-  50% {
-    filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.9));
-  }
 }
 
 
