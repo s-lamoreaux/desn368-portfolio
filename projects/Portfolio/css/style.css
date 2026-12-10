@@ -1,7 +1,3 @@
-/* ===========================
-   Crystallized by Sammy Lamoreaux
-   =========================== */
-
 * {
   box-sizing: border-box;
 }
@@ -13,22 +9,10 @@ html {
 body {
   max-width: 1280px;
   margin: 0 auto;
-  background: #000000;
   color: #ffffff;
   font-family: "Oswald", sans-serif;
   font-weight: 300;
 }
-
-h1,
-h2,
-p {
-  margin: 0;
-}
-
-a {
-  color: #ffffff;
-}
-
 
 
 header {
@@ -37,92 +21,125 @@ header {
   background: #000000;
 }
 
-
 .logoimg {
+  width: 100%;
+  max-width: 461px;
+  height: auto;
   margin: 75px auto 0;
 }
 
 .navbar {
+  width: 100%;
   margin-top: 53px;
-  padding: 60px 0px 40px;
+  padding: 40px 20px;
   background: #292a2d;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.button-board {
+  width: 230px;
+  max-width: 100%;
+  height: 110px;
+  background-image: url("image/Rectangle 3.png");
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .navlinks {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 80px;
+  gap: 30px 5%;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
 .navlinks a {
+  color: #ffffff;
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 222px;
+  width: 210px;
+  max-width: 100%;
   height: 90px;
-  border-radius: 45px;
+  border-radius: 20px;
   background: #73272d;
   font-size: 34px;
   font-weight: 400;
   text-decoration: none;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.6);
+  transition: transform 0.2s, box-shadow 0.2s;
 }
 
 .navlinks a:hover {
-  background: #8a2f37;
+  background: #280909;
+  transform: translateY(-4px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.8);
 }
 
-/* The hero is not shown in the mockup. */
-#hero {
-  display: none;
-}
-
+/* ---------- About ---------- */
 
 #aboutme {
+  margin-top: 60px;
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-start;
-  gap: 0px 123px;
-  margin-bottom: 50px;
-  padding: 104px 76px 96px;
+  align-items: center;
+  justify-content: center;
+  gap: 40px 6%;
+  padding: 80px 6% 100px;
 }
 
 #aboutme h2 {
+  transform: translateY(30px);
   font-family: "Italianno", cursive;
   width: 100%;
   margin-bottom: 24px;
   font-size: 64px;
   font-weight: 400;
   line-height: 1.1;
+  padding: 20px 0px 0px 20px;
+  text-align: center;
 }
 
 #aboutme p {
-  width: 620px;
+  width: 100%;
+  max-width: 620px;
   font-size: 26px;
   line-height: 1.4;
 }
 
 .me {
-  width: 344px;
-  height: 600px;
-  margin-top: -125px;
-  object-fit: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.outer-me {
+  width: 100%;
+  max-width: 345px;
+  aspect-ratio: 345 / 500;
+  background-image: url("image/Rectangle 4.png");
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 /* ---------- Products ---------- */
 
 #products {
+  width: 100%;
   display: flex;
   flex-wrap: wrap;
+  flex-direction: row;
   justify-content: center;
-  gap: 0 45px;
-  margin-top: 60px;
-  padding: 40px 20px 100px;
+  gap: 40px 4%;
+  margin-top: 100px;
+  padding: 40px 6% 100px;
   background: #292a2d;
-  
 }
 
 #products h2 {
@@ -141,47 +158,47 @@ header {
   display: flex;
   flex-direction: column;
   align-items: center;
-  width: 360px;
-  max-width: 30%;
+  justify-content: center;
+  width: 100%;
+  max-width: 360px;
+  aspect-ratio: 360 / 468;
+  background-image: url("image/Rectangle 6.png");
 }
 
 .footballpic,
 .helmetpic,
 .bballpic {
-  width: 360px;
-  max-width: 100%;
-  height: 325px;
-  margin-bottom: 7px;
-  border: 1px solid #4f5050;
+  width: 78%;
+  max-width: 280px;
+  aspect-ratio: 280 / 255;
   object-fit: cover;
 }
 
 .football p,
 .helmet p,
 .bball p {
-  max-width: 100%;
   display: flex;
   justify-content: center;
-  width: 120px;
+  align-items: center;
+  min-width: 98px;
+  padding: 0 10px;
+  min-height: 94px;
   background: #73272d;
   font-size: 32px;
   font-weight: 500;
-  line-height: 32px;
+  text-align: center;
 }
 
-.football p:first-of-type,
-.helmet p:first-of-type,
-.bball p:first-of-type {
-  height: 66px;
-  padding-top: 19px;
-  border-radius: 24px 24px 0 0;
-}
-
-.football p:last-of-type,
-.helmet p:last-of-type,
-.bball p:last-of-type {
-  height: 52px;
-  border-radius: 0 0 24px 24px;
+.pro-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 222px;
+  max-width: 100%;
+  height: 115px;
+  background: #73272d;
+  border-radius: 20px;
+  margin-top: 30px;
 }
 
 /* ---------- Course Projects ---------- */
@@ -190,8 +207,8 @@ header {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 0 108px;
-  padding: 69px 84px 174px 76px;
+  gap: 40px 8%;
+  padding: 69px 6% 174px;
   border-radius: 45px;
   background: #000000;
 }
@@ -203,22 +220,41 @@ header {
   margin-bottom: 90px;
   font-size: 64px;
   font-weight: 400;
-  line-height: 1.1;
+
+}
+
+.outer-cp {
+  width: 100%;
+  max-width: 500px;
+  aspect-ratio: 500 / 175;
+  background-image: url("image/Rectangle 7.png");
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 #course-projects a {
+  color: #ffffff;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 20px;
-  width: 391px;
+  width: 100%;
+  max-width: 391px;
   height: 91px;
-  border: 1px solid #4f5050;
   background: #73272d;
-  border-radius: 45px;
+  border-radius: 20px;
   font-size: 32px;
   font-weight: 500;
   text-decoration: none;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.6);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#course-projects a:hover {
+  background: #280909;
+  transform: translateY(-4px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.8);
 }
 
 /* ---------- Contact ---------- */
@@ -227,14 +263,26 @@ header {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 154px 20px 142px;
+  width: 100%;
+  padding: 154px 6% 142px;
   background: #292a2d;
+}
+
+.outer-cm {
+  background-image: url("image/Rectangle 8.png");
+  width: 100%;
+  max-width: 865px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
 }
 
 #contactme h2 {
   font-family: "Italianno", cursive;
-  width: 662px;
-  max-width: 100%;
+  width: 100%;
+  max-width: 662px;
+  margin: 0 auto;
   padding: 40px 48px 0;
   background: #73272d;
   font-size: 64px;
@@ -246,9 +294,12 @@ header {
 #contactme form {
   display: flex;
   flex-direction: column;
+  justify-content: center;
+  align-items: center;
   gap: 74px;
-  width: 662px;
-  max-width: 100%;
+  width: 100%;
+  max-width: 662px;
+  margin: 0 auto;
   padding: 58px 48px 92px;
   background: #73272d;
 }
@@ -263,16 +314,16 @@ header {
   height: 52px;
   padding: 0 18px;
   border: 0;
-  border-radius: 11px;
+  border-radius: 15px;
   background: #292a2d;
   color: #ffffff;
   font-family: "Oswald", sans-serif;
-  font-size: 26px;
+  font-size: 24px;
   font-weight: 300;
 }
 
 #contactme textarea {
-  padding-top: 11px;
+  margin-bottom: 10px;
   resize: none;
 }
 
@@ -283,7 +334,8 @@ header {
 }
 
 #contactme button {
-  width: 390px;
+  width: 100%;
+  max-width: 390px;
   height: 91px;
   margin: 0 auto;
   border: 0;
@@ -293,10 +345,14 @@ header {
   font-family: "Oswald", sans-serif;
   font-size: 33px;
   cursor: pointer;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.6);
+  transition: transform 0.2s, box-shadow 0.2s;
 }
 
 #contactme button:hover {
-  background: #35363a;
+  background: #280909;
+  transform: translateY(-4px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.8);
 }
 
 /* ---------- Footer ---------- */
@@ -311,13 +367,13 @@ footer {
 }
 
 footer img {
-  width: 220px;
+  width: 100%;
+  max-width: 220px;
 }
 
 footer p {
   margin-top: 40px;
   font-size: 25px;
-  line-height: 1.4;
 }
 
 footer a {
@@ -326,210 +382,4 @@ footer a {
   font-family: "Italianno", cursive;
   font-size: 26px;
   text-decoration: none;
-}
-
-footer a:hover {
-  color: #8a2f37;
-}
-
-/* ---------- Smaller screens ---------- */
-
-@media (max-width: 1240px) {
-  .navlinks {
-    gap: 30px;
-  }
-
-  .navlinks a {
-    width: 190px;
-    height: 76px;
-    font-size: 28px;
-  }
-
-  #aboutme {
-    flex-direction: column;
-    gap: 40px;
-    padding: 70px 30px 80px;
-  }
-
-  #aboutme h2 {
-    width: auto;
-    margin-bottom: 0;
-  }
-
-  #aboutme p {
-    width: 100%;
-    max-width: 620px;
-  }
-
-  .me {
-    margin-top: 0;
-  }
-
-  #products {
-    gap: 0 30px;
-    padding: 40px 20px 80px;
-  }
-
-  .football,
-  .helmet,
-  .bball {
-    width: 320px;
-  }
-
-  #course-projects {
-    gap: 0 40px;
-    padding: 60px 30px 120px;
-  }
-
-  #course-projects h2 {
-    margin-bottom: 60px;
-  }
-
-  #course-projects a {
-    width: 460px;
-  }
-
-  #contactme {
-    padding: 100px 20px;
-  }
-}
-
-@media (max-width: 800px) {
-  .logoimg {
-    width: 320px;
-    margin-top: 50px;
-  }
-
-  .navbar {
-    margin-top: 30px;
-    padding: 30px 16px;
-  }
-
-  .navlinks {
-    gap: 14px;
-  }
-
-  .navlinks a {
-    width: 160px;
-    height: 60px;
-    font-size: 24px;
-  }
-
-  #aboutme {
-    padding: 50px 20px;
-  }
-
-  #aboutme h2,
-  #products h2,
-  #course-projects h2 {
-    font-size: 38px;
-  }
-
-  #aboutme p {
-    font-size: 22px;
-  }
-
-  .me {
-    width: 100%;
-    max-width: 344px;
-    height: 460px;
-  }
-
-  #products {
-    gap: 20px 0;
-    padding: 40px 16px 70px;
-  }
-
-  #products h2 {
-    margin-bottom: 10px;
-  }
-
-  .football,
-  .helmet,
-  .bball {
-    width: 100%;
-    max-width: 360px;
-  }
-
-  #course-projects {
-    gap: 20px;
-    padding: 50px 20px 80px;
-  }
-
-  #course-projects h2 {
-    margin-bottom: 20px;
-  }
-
-  #course-projects a {
-    width: 100%;
-    height: 140px;
-    font-size: 28px;
-  }
-
-  #contactme {
-    padding: 60px 16px;
-  }
-
-  #contactme h2 {
-    padding: 30px 20px 0;
-    font-size: 38px;
-  }
-
-  #contactme form {
-    gap: 20px;
-    padding: 30px 20px 50px;
-  }
-
-  #contactme input,
-  #contactme textarea {
-    height: 48px;
-    font-size: 20px;
-  }
-
-  #contactme textarea {
-    height: 90px;
-    padding-top: 10px;
-  }
-
-  #contactme button {
-    width: 100%;
-    height: 56px;
-    font-size: 22px;
-  }
-
-  footer {
-    padding: 50px 16px 70px;
-  }
-
-  footer img {
-    width: 180px;
-  }
-
-  footer p {
-    font-size: 22px;
-  }
-
-  footer a {
-    font-size: 24px;
-  }
-}
-
-#contactme {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  width: 100%;
-  padding: 154px 20px 142px;
-  background: #292a2d;
-}
-
-#contactme h2 {
-  width: 662px;
-  max-width: 100%;
-  margin: 0 auto;
-
-}
-
-#contactme form {
-  margin: 0 auto;
 }
