@@ -26,9 +26,10 @@ header {
   max-width: 461px;
   height: auto;
   margin: 75px auto 0;
+
 }
 
-.logoimg {
+.logoimg{
   animation: sparkle 2.5s ease-in-out infinite;
 }
 
