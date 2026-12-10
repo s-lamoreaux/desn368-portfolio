@@ -56,7 +56,7 @@ h5{
 li {
   list-style: none;
   padding: 10px 30px;
-  background-image: url("images/mini-ball.png");
+  background-image: url("../images/mini-ball.png");
   background-repeat: no-repeat;
   background-position: left center;
   background-size: 20px;
