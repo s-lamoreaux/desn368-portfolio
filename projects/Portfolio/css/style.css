@@ -128,8 +128,6 @@ header {
   justify-content: center;
 }
 
-/* ---------- Products ---------- */
-
 #products {
   width: 100%;
   display: flex;
@@ -201,8 +199,6 @@ header {
   margin-top: 30px;
 }
 
-/* ---------- Course Projects ---------- */
-
 #course-projects {
   display: flex;
   flex-wrap: wrap;
@@ -257,8 +253,6 @@ header {
   box-shadow: 0 12px 20px rgba(0, 0, 0, 0.8);
 }
 
-/* ---------- Contact ---------- */
-
 #contactme {
   display: flex;
   flex-direction: column;
@@ -287,7 +281,6 @@ header {
   background: #73272d;
   font-size: 64px;
   font-weight: 400;
-  line-height: 1.1;
   text-align: center;
 }
 
@@ -354,8 +347,6 @@ header {
   transform: translateY(-4px);
   box-shadow: 0 12px 20px rgba(0, 0, 0, 0.8);
 }
-
-/* ---------- Footer ---------- */
 
 footer {
   display: flex;
